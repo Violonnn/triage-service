@@ -1,11 +1,20 @@
 import { GoogleGenAI } from "@google/genai";
 
-const geminiAI = new GoogleGenAI({apiKey: GEMINI_API_KEY});
+const API = process.env.GEMINI_API_KEY;
+const geminiAI = new GoogleGenAI({apiKey: API});
 
 export async function generate(prompt){
-  const text = await geminiAI.interactions.create({
+  try{
+
+     const text = await geminiAI.interactions.create({
     model: process.env.MODEL,
     input: prompt,
   });
+
   return text.output_text;
+
+  } catch(err){
+    console.error(err);
+    throw err;
+  }
 }
