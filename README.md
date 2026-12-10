@@ -1,1 +1,1 @@
-Develop a small HTTP service that turns a messy, multilingual incident report into validated structured data, plus an eval script that measures how accurate it is.
+A small HTTP service that turns a messy, multilingual incident report into validated structured data, plus an eval script that measures how accurate it is.
