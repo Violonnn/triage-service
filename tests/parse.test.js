@@ -1,5 +1,5 @@
 import { describe, it, expect} from "vitest"; 
-import { parseModelOutput } from "./parse.js";
+import { parseModelOutput } from "../src/parse.js";
 
 describe("parseModelOutput", () => {
   //Should return a valid JSON Object

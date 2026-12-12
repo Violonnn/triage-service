@@ -1,4 +1,4 @@
-import { generate } from  "./llm.js";
+import { generate } from  "../src/llm.js";
 
 try{
   const testOutput = await generate("What is a human?");

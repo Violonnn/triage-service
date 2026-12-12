@@ -1,4 +1,4 @@
-import { triage } from "./triage.js";
+import { triage } from "../src/triage.js";
 
 try {
   let report = await triage(
