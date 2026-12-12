@@ -1,4 +1,4 @@
-import { TriageResultSchema } from "./schema";
+import { TriageResultSchema } from "./schema.js";
 
 export function parseModelOutput(raw){
   const cleanedRaw = raw
@@ -18,8 +18,9 @@ export function parseModelOutput(raw){
   if (result.success){
     return result.data;
   } else {
+    console.log(result.error.issues);
     throw new Error (`Data is invalid. Please try again.`);
   }
-  
+
 }
 

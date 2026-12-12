@@ -17,10 +17,10 @@ const incidentSeverity = [
 ];
 
 export const TriageResultSchema = z.object({
-  type: z.num (incidentType),
-  severity: z.num(incidentSeverity),
-  locations: z.array(z.string()),
-  neesImmediateRescue: z.boolean()
+  type: z.enum (incidentType),
+  severity: z.enum(incidentSeverity),
+  location: z.array(z.string()),
+  needsImmediateRescue: z.boolean()
 });
 
 export const TriageRequestSchema = z.object({
