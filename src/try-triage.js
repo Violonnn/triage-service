@@ -2,7 +2,7 @@ import { triage } from "./triage.js";
 
 try {
   let report = await triage(
-  "Naay baha diri sa deca homes tunghaan, ni sud na sa among balay huhu patabang mi kay di najud makaya"
+  "May lindol tsaka yung kapatid ko ay na trap sa aming bahay NEED PO NAMIN NG HELP PLS!!!!"
 );
 console.log(report);
 }catch(err){

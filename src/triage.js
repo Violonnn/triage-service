@@ -51,7 +51,6 @@ export async function triage(text){
       let prompt = buildPrompt(text);
       console.log("Generating response...");
       let raw = await generate(prompt);
-      console.log("Parsing the response...");
       let parsedResult = parseModelOutput(raw);
 
       return parsedResult;
